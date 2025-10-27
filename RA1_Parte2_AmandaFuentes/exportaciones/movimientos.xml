@@ -1,0 +1,16 @@
+<?xml version="1.0"encoding="UTF-8"?>
+<cuenta>
+  <cliente nombre="Amanda " dni="55555555H" />
+  <fechaCreacion>2025-10-27</fechaCreacion>
+  <saldo>950.0</saldo>
+  <movimientos>
+    <movimiento tipo="Ingreso">
+      <importe>1000.0</importe>
+      <fecha>2025-10-27</fecha>
+    </movimiento>
+    <movimiento tipo="Retirada">
+      <importe>50.0</importe>
+      <fecha>2025-10-27</fecha>
+    </movimiento>
+  </movimientos>
+</cuenta>

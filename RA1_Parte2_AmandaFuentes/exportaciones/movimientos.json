@@ -1,0 +1,18 @@
+{
+  "cliente": "Amanda ",
+  "dni": "55555555H",
+  "fechaCreacion": "2025-10-27",
+  "saldo": 950.0,
+  "movimientos": [
+    {
+      "tipo": "Ingreso",
+      "importe": 1000.0,
+      "fecha": "2025-10-27"
+    },
+    {
+      "tipo": "Retirada",
+      "importe": 50.0,
+      "fecha": "2025-10-27"
+    }
+  ]
+}
